@@ -171,3 +171,4 @@ cython_debug/
 !docs/assets/figures/*.png
 !docs/assets/samples/*.png
 !docs/assets/video/*.jpg
+!docs/assets/video/*.mp4
